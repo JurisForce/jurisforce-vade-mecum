@@ -1,0 +1,619 @@
+{
+  "id": "jfn-oyfduvj3miuoukij",
+  "sigla": "Lei 9.099/1995",
+  "nome": "Lei dos Juizados Especiais (Lei nº 9.099/1995)",
+  "esfera": "federal",
+  "tipo": "leis-ordinarias",
+  "numero": "9099",
+  "ano": 1995,
+  "data": "1995-09-26",
+  "titulo": "Lei nº 9.099 de 26/09/1995",
+  "ementa": "Dispõe sobre os Juizados Especiais Cíveis e Criminais e dá outras providências.",
+  "urn": "urn:lex:br:federal:lei:1995-09-26;9099",
+  "versao_texto": "compilada (texto vigente)",
+  "conteudo_status": "completo",
+  "revogada": false,
+  "fonte": {
+    "nome": "ctresb/leis (GitHub, MIT)",
+    "url_original": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:1995-09-26;9099",
+    "arquivo": "https://github.com/ctresb/leis/blob/c9f21b4/federal/leis-ordinarias/1995/lei-9099-1995-09-26.md"
+  },
+  "coletado_em": "2026-10-13",
+  "total_artigos": 99,
+  "dispositivos": [
+    {
+      "artigo": "1º",
+      "artigo_normalizado": "1",
+      "texto": "**Art. 1º** Os Juizados Especiais Cíveis e Criminais, órgãos da Justiça Ordinária, serão criados pela União, no Distrito Federal e nos Territórios, e pelos Estados, para conciliação, processo, julgamento e execução, nas causas de sua competência.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-1"
+    },
+    {
+      "artigo": "2º",
+      "artigo_normalizado": "2",
+      "texto": "**Art. 2º** O processo orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, buscando, sempre que possível, a conciliação ou a transação.\n\n#### CAPÍTULO II — DOS JUIZADOS ESPECIAIS CÍVEIS\n\n##### Seção I — Da competência",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-2"
+    },
+    {
+      "artigo": "3º",
+      "artigo_normalizado": "3",
+      "texto": "**Art. 3º** O Juizado Especial Cível tem competência para conciliação, processo e julgamento das causas cíveis de menor complexidade, assim consideradas:\n\nI - as causas cujo valor não exceda a quarenta vezes o salário mínimo;\n\nII - as enumeradas no art. 275, inciso II, do Código de Processo Civil;\n\nIII - a ação de despejo para uso próprio;\n\nIV - as ações possessórias sobre bens imóveis de valor não excedente ao fixado no inciso I deste artigo.\n\n**§ 1º** Compete ao Juizado Especial promover a execução:\n\nI - dos seus julgados;\n\nII - dos títulos executivos extrajudiciais, no valor de até quarenta vezes o salário mínimo, observado o disposto no § 1º do art. 8º desta Lei.\n\n**§ 2º** Ficam excluídas da competência do Juizado Especial as causas de natureza alimentar, falimentar, fiscal e de interesse da Fazenda Pública, e também as relativas a acidentes de trabalho, a resíduos e ao estado e capacidade das pessoas, ainda que de cunho patrimonial.\n\n**§ 3º** A opção pelo procedimento previsto nesta Lei importará em renúncia ao crédito excedente ao limite estabelecido neste artigo, excetuada a hipótese de conciliação.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-3"
+    },
+    {
+      "artigo": "4º",
+      "artigo_normalizado": "4",
+      "texto": "**Art. 4º** É competente, para as causas previstas nesta Lei, o Juizado do foro:\n\nI - do domicílio do réu ou, a critério do autor, do local onde aquele exerça atividades profissionais ou econômicas ou mantenha estabelecimento, filial, agência, sucursal ou escritório;\n\nII - do lugar onde a obrigação deva ser satisfeita;\n\nIII - do domicílio do autor ou do local do ato ou fato, nas ações para reparação de dano de qualquer natureza.\n\n**Parágrafo único.** Em qualquer hipótese, poderá a ação ser proposta no foro previsto no inciso I deste artigo.\n\n##### Seção II — Do Juiz, dos conciliadores e dos Juízes leigos",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-4"
+    },
+    {
+      "artigo": "5º",
+      "artigo_normalizado": "5",
+      "texto": "**Art. 5º** O Juiz dirigirá o processo com liberdade para determinar as provas a serem produzidas, para apreciá-las e para dar especial valor às regras de experiência comum ou técnica.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-5"
+    },
+    {
+      "artigo": "6º",
+      "artigo_normalizado": "6",
+      "texto": "**Art. 6º** O Juiz adotará em cada caso a decisão que reputar mais justa e equânime, atendendo aos fins sociais da lei e às exigências do bem comum.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-6"
+    },
+    {
+      "artigo": "7º",
+      "artigo_normalizado": "7",
+      "texto": "**Art. 7º** Os conciliadores e Juízes leigos são auxiliares da Justiça, recrutados, os primeiros, preferentemente, entre os bacharéis em Direito, e os segundos, entre advogados com mais de cinco anos de experiência.\n\n**Parágrafo único.** Os Juízes leigos ficarão impedidos de exercer a advocacia perante os Juizados Especiais, enquanto no desempenho de suas funções.\n\n##### Seção III — Das partes",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-7"
+    },
+    {
+      "artigo": "8º",
+      "artigo_normalizado": "8",
+      "texto": "**Art. 8º** Não poderão ser partes, no processo instituído por esta Lei, o incapaz, o preso, as pessoas jurídicas de direito público, as empresas públicas da União, a massa falida e o insolvente civil.\n\n**§ 1º** Somente serão admitidas a propor ação perante o Juizado Especial: *(Parágrafo com redação dada pela Lei nº 12.126, de 16/12/2009)*\n\nI - as pessoas físicas capazes, excluídos os cessionários de direito de pessoas jurídicas; *(Inciso acrescido pela Lei nº 12.126, de 16/12/2009)*\n\nII - as pessoas enquadradas como microempreendedores individuais, microempresas e empresas de pequeno porte na forma da Lei Complementar nº 123, de 14 de dezembro de 2006; *(Inciso acrescido pela Lei nº 12.126, de 16/12/2009,* *e* *com nova redação dada pela Lei Complementar nº 147, de 7/8/2014)*\n\nIII - as pessoas jurídicas qualificadas como Organização da Sociedade Civil de Interesse Público, nos termos da Lei nº 9.790, de 23 de março de 1999; *(Inciso acrescido pela Lei nº 12.126, de 16/12/2009)*\n\nIV - as sociedades de crédito ao microempreendedor, nos termos do art. 1º da Lei nº 10.194, de 14 de fevereiro de 2001. *(Inciso acrescido pela Lei nº 12.126, de 16/12/2009)*\n\n**§ 2º** O maior de dezoito anos poderá ser autor, independentemente de assistência, inclusive para fins de conciliação.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-8"
+    },
+    {
+      "artigo": "9º",
+      "artigo_normalizado": "9",
+      "texto": "**Art. 9º** Nas causas de valor até vinte salários mínimos, as partes comparecerão pessoalmente, podendo ser assistidas por advogado; nas de valor superior, a assistência é obrigatória.\n\n**§ 1º** Sendo facultativa a assistência, se uma das partes comparecer assistida por advogado, ou se o réu for pessoa jurídica ou firma individual, terá a outra parte, se quiser, assistência judiciária prestada por órgão instituído junto ao Juizado Especial, na forma da lei local.\n\n**§ 2º** O Juiz alertará as partes da conveniência do patrocínio por advogado, quando a causa o recomendar.\n\n**§ 3º** O mandato ao advogado poderá ser verbal, salvo quanto aos poderes especiais.\n\n**§ 4º** O réu, sendo pessoa jurídica ou titular de firma individual, poderá ser representado por preposto credenciado, munido de carta de preposição com poderes para transigir, sem haver necessidade de vínculo empregatício. *(Parágrafo com redação dada pela Lei nº 12.137, de 18/12/2009)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-9"
+    },
+    {
+      "artigo": "10",
+      "artigo_normalizado": "10",
+      "texto": "**Art. 10.** Não se admitirá, no processo, qualquer forma de intervenção de terceiro nem de assistência. Admitir-se-á o litisconsórcio.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-10"
+    },
+    {
+      "artigo": "11",
+      "artigo_normalizado": "11",
+      "texto": "**Art. 11.** O Ministério Público intervirá nos casos previstos em lei.\n\n##### Seção IV — Dos atos processuais",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-11"
+    },
+    {
+      "artigo": "12",
+      "artigo_normalizado": "12",
+      "texto": "**Art. 12.** Os atos processuais serão públicos e poderão realizar-se em horário noturno, conforme dispuserem as normas de organização judiciária.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-12"
+    },
+    {
+      "artigo": "12-A",
+      "artigo_normalizado": "12-A",
+      "texto": "**Art. 12-A.** Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, para a prática de qualquer ato processual, inclusive para a interposição de recursos, computar-se-ão somente os dias úteis. *(Artigo acrescido pela Lei nº 13.728, de 31/10/2018)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-12-a"
+    },
+    {
+      "artigo": "13",
+      "artigo_normalizado": "13",
+      "texto": "**Art. 13.** Os atos processuais serão válidos sempre que preencherem as finalidades para as quais forem realizados, atendidos os critérios indicados no art. 2º desta Lei.\n\n**§ 1º** Não se pronunciará qualquer nulidade sem que tenha havido prejuízo.\n\n**§ 2º** A prática de atos processuais em outras comarcas poderá ser solicitada por qualquer meio idôneo de comunicação.\n\n**§ 3º** Apenas os atos considerados essenciais serão registrados resumidamente, em notas manuscritas, datilografadas, taquigrafadas ou estenotipadas. Os demais atos poderão ser gravados em fita magnética ou equivalente, que será inutilizada após o trânsito em julgado da decisão.\n\n**§ 4º** As normas locais disporão sobre a conservação das peças do processo e demais documentos que o instruem.\n\n##### Seção V — Do pedido",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-13"
+    },
+    {
+      "artigo": "14",
+      "artigo_normalizado": "14",
+      "texto": "**Art. 14.** O processo instaurar-se-á com a apresentação do pedido, escrito ou oral, à Secretaria do Juizado.\n\n**§ 1º** Do pedido constarão, de forma simples e em linguagem acessível:\n\nI - o nome, a qualificação e o endereço das partes;\n\nII - os fatos e os fundamentos, de forma sucinta;\n\nIII - o objeto e seu valor.\n\n**§ 2º** É lícito formular pedido genérico quando não for possível determinar, desde logo, a extensão da obrigação.\n\n**§ 3º** O pedido oral será reduzido a escrito pela Secretaria do Juizado, podendo ser utilizado o sistema de fichas ou formulários impressos.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-14"
+    },
+    {
+      "artigo": "15",
+      "artigo_normalizado": "15",
+      "texto": "**Art. 15.** Os pedidos mencionados no art. 3º desta Lei poderão ser alternativos ou cumulados; nesta última hipótese, desde que conexos e a soma não ultrapasse o limite fixado naquele dispositivo.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-15"
+    },
+    {
+      "artigo": "16",
+      "artigo_normalizado": "16",
+      "texto": "**Art. 16.** Registrado o pedido, independentemente de distribuição e autuação, a Secretaria do Juizado designará a sessão de conciliação, a realizar-se no prazo de quinze dias.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-16"
+    },
+    {
+      "artigo": "17",
+      "artigo_normalizado": "17",
+      "texto": "**Art. 17.** Comparecendo inicialmente ambas as partes, instaurar-se-á, desde logo, a sessão de conciliação, dispensados o registro prévio de pedido e a citação.\n\n**Parágrafo único.** Havendo pedidos contrapostos, poderá ser dispensada a contestação formal e ambos serão apreciados na mesma sentença.\n\n##### Seção VI — Das citações e intimações",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-17"
+    },
+    {
+      "artigo": "18",
+      "artigo_normalizado": "18",
+      "texto": "**Art. 18.** A citação far-se-á:\n\nI - por correspondência, com aviso de recebimento em mão própria;\n\nII - tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado;\n\nIII - sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória.\n\n**§ 1º** A citação conterá cópia do pedido inicial, dia e hora para comparecimento do citando e advertência de que, não comparecendo este, considerar-se-ão verdadeiras as alegações iniciais, e será proferido julgamento, de plano.\n\n**§ 2º** Não se fará citação por edital.\n\n**§ 3º** O comparecimento espontâneo suprirá a falta ou nulidade da citação.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-18"
+    },
+    {
+      "artigo": "19",
+      "artigo_normalizado": "19",
+      "texto": "**Art. 19.** As intimações serão feitas na forma prevista para citação, ou por qualquer outro meio idôneo de comunicação.\n\n**§ 1º** Dos atos praticados na audiência, considerar-se-ão desde logo cientes as partes.\n\n**§ 2º** As partes comunicarão ao juízo as mudanças de endereço ocorridas no curso do processo, reputando-se eficazes as intimações enviadas ao local anteriormente indicado, na ausência da comunicação.\n\n##### Seção VII — Da revelia",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-19"
+    },
+    {
+      "artigo": "20",
+      "artigo_normalizado": "20",
+      "texto": "**Art. 20.** Não comparecendo o demandado à sessão de conciliação ou à audiência de instrução e julgamento, reputar-se-ão verdadeiros os fatos alegados no pedido inicial, salvo se o contrário resultar da convicção do Juiz.\n\n##### Seção VIII — Da conciliação e do juízo arbitral",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-20"
+    },
+    {
+      "artigo": "21",
+      "artigo_normalizado": "21",
+      "texto": "**Art. 21.** Aberta a sessão, o Juiz togado ou leigo esclarecerá as partes presentes sobre as vantagens da conciliação, mostrando-lhes os riscos e as conseqüências do litígio, especialmente quanto ao disposto no § 3º do art. 3º desta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-21"
+    },
+    {
+      "artigo": "22",
+      "artigo_normalizado": "22",
+      "texto": "**Art. 22.** A conciliação será conduzida pelo Juiz togado ou leigo ou por conciliador sob sua orientação.\n\n**§ 1º** Obtida a conciliação, esta será reduzida a escrito e homologada pelo Juiz togado mediante sentença com eficácia de título executivo. *(Parágrafo único transformado em § 1º e com redação dada pela Lei nº 13.994, de 24/4/2020)*\n\n**§ 2º** É cabível a conciliação não presencial conduzida pelo Juizado mediante o emprego dos recursos tecnológicos disponíveis de transmissão de sons e imagens em tempo real, devendo o resultado da tentativa de conciliação ser reduzido a escrito com os anexos pertinentes. *(Parágrafo acrescido pela Lei nº 13.994, de 24/4/2020)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-22"
+    },
+    {
+      "artigo": "23",
+      "artigo_normalizado": "23",
+      "texto": "**Art. 23.** Se o demandado não comparecer ou recusar-se a participar da tentativa de conciliação não presencial, o Juiz togado proferirá sentença. *(Artigo com redação dada pela Lei nº 13.994, de 24/4/2020)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-23"
+    },
+    {
+      "artigo": "24",
+      "artigo_normalizado": "24",
+      "texto": "**Art. 24.** Não obtida a conciliação, as partes poderão optar, de comum acordo, pelo juízo arbitral, na forma prevista nesta Lei.\n\n**§ 1º** O juízo arbitral considerar-se-á instaurado, independentemente de termo de compromisso, com a escolha do árbitro pelas partes. Se este não estiver presente, o Juiz convocá-lo-á e designará, de imediato, a data para a audiência de instrução.\n\n**§ 2º** O árbitro será escolhido dentre os juízes leigos.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-24"
+    },
+    {
+      "artigo": "25",
+      "artigo_normalizado": "25",
+      "texto": "**Art. 25.** O árbitro conduzirá o processo com os mesmos critérios do Juiz, na forma dos arts. 5º e 6º desta Lei, podendo decidir por eqüidade.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-25"
+    },
+    {
+      "artigo": "26",
+      "artigo_normalizado": "26",
+      "texto": "**Art. 26.** Ao término da instrução, ou nos cinco dias subseqüentes, o árbitro apresentará o laudo ao Juiz togado para homologação por sentença irrecorrível.\n\n##### Seção IX — Da instrução e julgamento",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-26"
+    },
+    {
+      "artigo": "27",
+      "artigo_normalizado": "27",
+      "texto": "**Art. 27.** Não instituído o juízo arbitral, proceder-se-á imediatamente à audiência de instrução e julgamento, desde que não resulte prejuízo para a defesa.\n\n**Parágrafo único.** Não sendo possível a sua realização imediata, será a audiência designada para um dos quinze dias subseqüentes, cientes, desde logo, as partes e testemunhas eventualmente presentes.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-27"
+    },
+    {
+      "artigo": "28",
+      "artigo_normalizado": "28",
+      "texto": "**Art. 28.** Na audiência de instrução e julgamento serão ouvidas as partes, colhida a prova e, em seguida, proferida a sentença.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-28"
+    },
+    {
+      "artigo": "29",
+      "artigo_normalizado": "29",
+      "texto": "**Art. 29.** Serão decididos de plano todos os incidentes que possam interferir no regular prosseguimento da audiência. As demais questões serão decididas na sentença.\n\n**Parágrafo único.** Sobre os documentos apresentados por uma das partes, manifestar-se-á imediatamente a parte contrária, sem interrupção da audiência.\n\n##### Seção X — Da resposta do réu",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-29"
+    },
+    {
+      "artigo": "30",
+      "artigo_normalizado": "30",
+      "texto": "**Art. 30.** A contestação, que será oral ou escrita, conterá toda matéria de defesa, exceto argüição de suspeição ou impedimento do Juiz, que se processará na forma da legislação em vigor.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-30"
+    },
+    {
+      "artigo": "31",
+      "artigo_normalizado": "31",
+      "texto": "**Art. 31.** Não se admitirá a reconvenção. É lícito ao réu, na contestação, formular pedido em seu favor, nos limites do art. 3º desta Lei, desde que fundado nos mesmos fatos que constituem objeto da controvérsia.\n\n**Parágrafo único.** O autor poderá responder ao pedido do réu na própria audiência ou requerer a designação da nova data, que será desde logo fixada, cientes todos os presentes.\n\n##### Seção XI — Das provas",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-31"
+    },
+    {
+      "artigo": "32",
+      "artigo_normalizado": "32",
+      "texto": "**Art. 32.** Todos os meios de prova moralmente legítimos, ainda que não especificados em lei, são hábeis para provar a veracidade dos fatos alegados pelas partes.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-32"
+    },
+    {
+      "artigo": "33",
+      "artigo_normalizado": "33",
+      "texto": "**Art. 33.** Todas as provas serão produzidas na audiência de instrução e julgamento, ainda que não requeridas previamente, podendo o Juiz limitar ou excluir as que considerar excessivas, impertinentes ou protelatórias.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-33"
+    },
+    {
+      "artigo": "34",
+      "artigo_normalizado": "34",
+      "texto": "**Art. 34.** As testemunhas, até o máximo de três para cada parte, comparecerão à audiência de instrução e julgamento levadas pela parte que as tenha arrolado, independentemente de intimação, ou mediante esta, se assim for requerido.\n\n**§ 1º** O requerimento para intimação das testemunhas será apresentado à Secretaria no mínimo cinco dias antes da audiência de instrução e julgamento.\n\n**§ 2º** Não comparecendo a testemunha intimada, o Juiz poderá determinar sua imediata condução, valendo-se, se necessário, do concurso da força pública.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-34"
+    },
+    {
+      "artigo": "35",
+      "artigo_normalizado": "35",
+      "texto": "**Art. 35.** Quando a prova do fato exigir, o Juiz poderá inquirir técnicos de sua confiança, permitida às partes a apresentação de parecer técnico.\n\n**Parágrafo único.** No curso da audiência, poderá o Juiz, de ofício ou a requerimento das partes, realizar inspeção em pessoas ou coisas, ou determinar que o faça pessoa de sua confiança, que lhe relatará informalmente o verificado.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-35"
+    },
+    {
+      "artigo": "36",
+      "artigo_normalizado": "36",
+      "texto": "**Art. 36.** A prova oral não será reduzida a escrito, devendo a sentença referir, no essencial, os informes trazidos nos depoimentos.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-36"
+    },
+    {
+      "artigo": "37",
+      "artigo_normalizado": "37",
+      "texto": "**Art. 37.** A instrução poderá ser dirigida por Juiz leigo, sob a supervisão de Juiz togado.\n\n##### Seção XII — Da sentença",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-37"
+    },
+    {
+      "artigo": "38",
+      "artigo_normalizado": "38",
+      "texto": "**Art. 38.** A sentença mencionará os elementos de convicção do Juiz, com breve resumo dos fatos relevantes ocorridos em audiência, dispensado o relatório.\n\n**Parágrafo único.** Não se admitirá sentença condenatória por quantia ilíquida, ainda que genérico o pedido.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-38"
+    },
+    {
+      "artigo": "39",
+      "artigo_normalizado": "39",
+      "texto": "**Art. 39.** É ineficaz a sentença condenatória na parte que exceder a alçada estabelecida nesta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-39"
+    },
+    {
+      "artigo": "40",
+      "artigo_normalizado": "40",
+      "texto": "**Art. 40.** O Juiz leigo que tiver dirigido a instrução proferirá sua decisão e imediatamente a submeterá ao Juiz togado, que poderá homologá-la, proferir outra em substituição ou, antes de se manifestar, determinar a realização de atos probatórios indispensáveis.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-40"
+    },
+    {
+      "artigo": "41",
+      "artigo_normalizado": "41",
+      "texto": "**Art. 41.** Da sentença, excetuada a homologatória de conciliação ou laudo arbitral, caberá recurso para o próprio Juizado.\n\n**§ 1º** O recurso será julgado por uma turma composta por três Juízes togados, em exercício no primeiro grau de jurisdição, reunidos na sede do Juizado.\n\n**§ 2º** No recurso, as partes serão obrigatoriamente representadas por advogado.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-41"
+    },
+    {
+      "artigo": "42",
+      "artigo_normalizado": "42",
+      "texto": "**Art. 42.** O recurso será interposto no prazo de dez dias, contados da ciência da sentença, por petição escrita, da qual constarão as razões e o pedido do recorrente.\n\n**§ 1º** O preparo será feito, independentemente de intimação, nas quarenta e oito horas seguintes à interposição, sob pena de deserção.\n\n**§ 2º** Após o preparo, a Secretaria intimará o recorrido para oferecer resposta escrita no prazo de dez dias.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-42"
+    },
+    {
+      "artigo": "43",
+      "artigo_normalizado": "43",
+      "texto": "**Art. 43.** O recurso terá somente efeito devolutivo, podendo o Juiz dar-lhe efeito suspensivo, para evitar dano irreparável para a parte.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-43"
+    },
+    {
+      "artigo": "44",
+      "artigo_normalizado": "44",
+      "texto": "**Art. 44.** As partes poderão requerer a transcrição da gravação da fita magnética a que alude o § 3º do art. 13 desta Lei, correndo por conta do requerente as despesas respectivas.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-44"
+    },
+    {
+      "artigo": "45",
+      "artigo_normalizado": "45",
+      "texto": "**Art. 45.** As partes serão intimadas da data da sessão de julgamento.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-45"
+    },
+    {
+      "artigo": "46",
+      "artigo_normalizado": "46",
+      "texto": "**Art. 46.** O julgamento em segunda instância constará apenas da ata, com a indicação suficiente do processo, fundamentação sucinta e parte dispositiva. Se a sentença for confirmada pelos próprios fundamentos, a súmula do julgamento servirá de acórdão.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-46"
+    },
+    {
+      "artigo": "47",
+      "artigo_normalizado": "47",
+      "texto": "**Art. 47.** (VETADO)\n\n##### Seção XIII — Dos embargos de declaração",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-47"
+    },
+    {
+      "artigo": "48",
+      "artigo_normalizado": "48",
+      "texto": "**Art. 48.** Caberão embargos de declaração contra sentença ou acórdão nos casos previstos no Código de Processo Civil. *(“Caput” do artigo com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor 1 ano após a publicação)*\n\n**Parágrafo único.** Os erros materiais podem ser corrigidos de ofício.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-48"
+    },
+    {
+      "artigo": "49",
+      "artigo_normalizado": "49",
+      "texto": "**Art. 49.** Os embargos de declaração serão interpostos por escrito ou oralmente, no prazo de cinco dias, contados da ciência da decisão.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-49"
+    },
+    {
+      "artigo": "50",
+      "artigo_normalizado": "50",
+      "texto": "**Art. 50.** Os embargos de declaração interrompem o prazo para a interposição de recurso. *(Artigo com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor 1 ano após a publicação)*\n\n##### Seção XIV — Da extinção do processo sem julgamento do mérito",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-50"
+    },
+    {
+      "artigo": "51",
+      "artigo_normalizado": "51",
+      "texto": "**Art. 51.** Extingue-se o processo, além dos casos previstos em lei:\n\nI - quando o autor deixar de comparecer a qualquer das audiências do processo;\n\nII - quando inadmissível o procedimento instituído por esta Lei ou seu prosseguimento, após a conciliação;\n\nIII - quando for reconhecida a incompetência territorial;\n\nIV - quando sobrevier qualquer dos impedimentos previstos no art. 8º desta Lei;\n\nV - quando, falecido o autor, a habilitação depender de sentença ou não se der no prazo de trinta dias;\n\nVI - quando, falecido o réu, o autor não promover a citação dos sucessores no prazo de trinta dias da ciência do fato.\n\n**§ 1º** A extinção do processo independerá, em qualquer hipótese, de prévia intimação pessoal das partes.\n\n**§ 2º** No caso do inciso I deste artigo, quando comprovar que a ausência decorre de força maior, a parte poderá ser isentada, pelo Juiz, do pagamento das custas.\n\n##### Seção XV — Da execução",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-51"
+    },
+    {
+      "artigo": "52",
+      "artigo_normalizado": "52",
+      "texto": "**Art. 52.** A execução da sentença processar-se-á no próprio Juizado, aplicando-se, no que couber, o disposto no Código de Processo Civil, com as seguintes alterações:\n\nI - as sentenças serão necessariamente líquidas, contendo a conversão em Bônus do Tesouro Nacional - BTN ou índice equivalente;\n\nII - os cálculos de conversão de índices, de honorários, de juros e de outras parcelas serão efetuados por servidor judicial;\n\nIII - a intimação da sentença será feita, sempre que possível, na própria audiência em que for proferida. Nessa intimação, o vencido será instado a cumprir a sentença tão logo ocorra seu trânsito em julgado, e advertido dos efeitos do seu descumprimento (inciso V);\n\nIV - não cumprida voluntariamente a sentença transitada em julgado, e tendo havido solicitação do interessado, que poderá ser verbal, proceder-se-á desde logo à execução, dispensada nova citação;\n\nV - nos casos de obrigação de entregar, de fazer, ou de não fazer, o Juiz, na sentença ou na fase de execução, cominará multa diária, arbitrada de acordo com as condições econômicas do devedor, para a hipótese de inadimplemento. Não cumprida a obrigação, o credor poderá requerer a elevação da multa ou a transformação da condenação em perdas e danos, que o Juiz de imediato arbitrará, seguindo-se a execução por quantia certa, incluída a multa vencida de obrigação de dar, quando evidenciada a malícia do devedor na execução do julgado;\n\nVI - na obrigação de fazer, o Juiz pode determinar o cumprimento por outrem, fixado o valor que o devedor deve depositar para as despesas, sob pena de multa diária;\n\nVII - na alienação forçada dos bens, o Juiz poderá autorizar o devedor, o credor ou terceira pessoa idônea a tratar da alienação do bem penhorado, a qual se aperfeiçoará em juízo até a data fixada para a praça ou leilão. Sendo o preço inferior ao da avaliação, as partes serão ouvidas. Se o pagamento não for à vista, será oferecida caução idônea, nos casos de alienação de bem móvel, ou hipotecado o imóvel;\n\nVIII - é dispensada a publicação de editais em jornais, quando se tratar de alienação de bens de pequeno valor;\n\nIX - o devedor poderá oferecer embargos, nos autos da execução, versando sobre:\n\na) falta ou nulidade da citação no processo, se ele correu à revelia;\n\nb) manifesto excesso de execução;\n\nc) erro de cálculo;\n\nd) causa impeditiva, modificativa ou extintiva da obrigação, superveniente à sentença.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-52"
+    },
+    {
+      "artigo": "53",
+      "artigo_normalizado": "53",
+      "texto": "**Art. 53.** A execução de título executivo extrajudicial, no valor de até quarenta salários mínimos, obedecerá ao disposto no Código de Processo Civil, com as modificações introduzidas por esta Lei.\n\n**§ 1º** Efetuada a penhora, o devedor será intimado a comparecer à audiência de conciliação, quando poderá oferecer embargos (art. 52, IX), por escrito ou verbalmente.\n\n**§ 2º** Na audiência, será buscado o meio mais rápido e eficaz para a solução do litígio, se possível com dispensa da alienação judicial, devendo o conciliador propor, entre outras medidas cabíveis, o pagamento do débito a prazo ou a prestação, a dação em pagamento ou a imediata adjudicação do bem penhorado.\n\n**§ 3º** Não apresentados os embargos em audiência, ou julgados improcedentes, qualquer das partes poderá requerer ao Juiz a adoção de uma das alternativas do parágrafo anterior.\n\n**§ 4º** Não encontrado o devedor ou inexistindo bens penhoráveis, o processo será imediatamente extinto, devolvendo-se os documentos ao autor.\n\n##### Seção XVI — Das despesas",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-53"
+    },
+    {
+      "artigo": "54",
+      "artigo_normalizado": "54",
+      "texto": "**Art. 54.** O acesso ao Juizado Especial independerá, em primeiro grau de jurisdição, do pagamento de custas, taxas ou despesas.\n\n**Parágrafo único.** O preparo do recurso, na forma do § 1º do art. 42 desta Lei, compreenderá todas as despesas processuais, inclusive aquelas dispensadas em primeiro grau de jurisdição, ressalvada a hipótese de assistência judiciária gratuita.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-54"
+    },
+    {
+      "artigo": "55",
+      "artigo_normalizado": "55",
+      "texto": "**Art. 55.** A sentença de primeiro grau não condenará o vencido em custas e honorários de advogado, ressalvados os casos de litigância de má-fé. Em segundo grau, o recorrente, vencido, pagará as custas e honorários de advogado, que serão fixados entre dez por cento e vinte por cento do valor de condenação ou, não havendo condenação, do valor corrigido da causa.\n\n**Parágrafo único.** Na execução não serão contadas custas, salvo quando:\n\nI - reconhecida a litigância de má-fé;\n\nII - improcedentes os embargos do devedor;\n\nIII - tratar-se de execução de sentença que tenha sido objeto de recurso improvido do devedor.\n\n##### Seção XVII — Disposições finais",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-55"
+    },
+    {
+      "artigo": "56",
+      "artigo_normalizado": "56",
+      "texto": "**Art. 56.** Instituído o Juizado Especial, serão implantadas as curadorias necessárias e o serviço de assistência judiciária.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-56"
+    },
+    {
+      "artigo": "57",
+      "artigo_normalizado": "57",
+      "texto": "**Art. 57.** O acordo extrajudicial, de qualquer natureza ou valor, poderá ser homologado, no juízo competente, independentemente de termo, valendo a sentença como título executivo judicial.\n\n**Parágrafo único.** Valerá como título extrajudicial o acordo celebrado pelas partes, por instrumento escrito, referendado pelo órgão competente do Ministério Público.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-57"
+    },
+    {
+      "artigo": "58",
+      "artigo_normalizado": "58",
+      "texto": "**Art. 58.** As normas de organização judiciária local poderão estender a conciliação prevista nos arts. 22 e 23 a causas não abrangidas por esta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-58"
+    },
+    {
+      "artigo": "59",
+      "artigo_normalizado": "59",
+      "texto": "**Art. 59.** Não se admitirá ação rescisória nas causas sujeitas ao procedimento instituído por esta Lei.\n\n#### CAPÍTULO III — DOS JUIZADOS ESPECIAIS CRIMINAIS\n\nDISPOSIÇÕES GERAIS",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-59"
+    },
+    {
+      "artigo": "60",
+      "artigo_normalizado": "60",
+      "texto": "**Art. 60.** O Juizado Especial Criminal, provido por juízes togados ou togados e leigos, tem competência para a conciliação, o julgamento e a execução das infrações penais de menor potencial ofensivo, respeitadas as regras de conexão e continência. *(“Caput” do artigo com redação dada pela Lei nº 11.313, de 28/6/2006)*\n\n**Parágrafo único.** Na reunião de processos, perante o juízo comum ou o tribunal do júri, decorrentes da aplicação das regras de conexão e continência, observar-se-ão os institutos da transação penal e da composição dos danos civis. *(Parágrafo único acrescido pela Lei nº 11.313, de 28/6/2006)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-60"
+    },
+    {
+      "artigo": "61",
+      "artigo_normalizado": "61",
+      "texto": "**Art. 61.** Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa. *(Artigo com redação dada pela Lei nº 11.313, de 28/6/2006)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-61"
+    },
+    {
+      "artigo": "62",
+      "artigo_normalizado": "62",
+      "texto": "**Art. 62.** O processo perante o Juizado Especial orientar-se-á pelos critérios da oralidade, simplicidade, informalidade, economia processual e celeridade, objetivando, sempre que possível, a reparação dos danos sofridos pela vítima e a aplicação de pena não privativa de liberdade. *(Artigo com redação dada pela Lei nº 13.603, de 9/1/2018)*\n\n##### Seção I — Da competência e dos atos processuais",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-62"
+    },
+    {
+      "artigo": "63",
+      "artigo_normalizado": "63",
+      "texto": "**Art. 63.** A competência do Juizado será determinada pelo lugar em que foi praticada a infração penal.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-63"
+    },
+    {
+      "artigo": "64",
+      "artigo_normalizado": "64",
+      "texto": "**Art. 64.** Os atos processuais serão públicos e poderão realizar-se em horário noturno e em qualquer dia da semana, conforme dispuserem as normas de organização judiciária.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-64"
+    },
+    {
+      "artigo": "65",
+      "artigo_normalizado": "65",
+      "texto": "**Art. 65.** Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizados, atendidos os critérios indicados no art. 62 desta Lei.\n\n**§ 1º** Não se pronunciará qualquer nulidade sem que tenha havido prejuízo.\n\n**§ 2º** A prática de atos processuais em outras comarcas poderá ser solicitada por qualquer meio hábil de comunicação.\n\n**§ 3º** Serão objeto de registro escrito exclusivamente os atos havidos por essenciais. Os atos realizados em audiência de instrução e julgamento poderão ser gravados em fita magnética ou equivalente.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-65"
+    },
+    {
+      "artigo": "66",
+      "artigo_normalizado": "66",
+      "texto": "**Art. 66.** A citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado.\n\n**Parágrafo único.** Não encontrado o acusado para ser citado, o Juiz encaminhará as peças existentes ao Juízo comum para adoção do procedimento previsto em lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-66"
+    },
+    {
+      "artigo": "67",
+      "artigo_normalizado": "67",
+      "texto": "**Art. 67.** A intimação far-se-á por correspondência, com aviso de recebimento pessoal ou, tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregado da recepção, que será obrigatoriamente identificado, ou, sendo necessário, por oficial de justiça, independentemente de mandado ou carta precatória, ou ainda por qualquer meio idôneo de comunicação.\n\n**Parágrafo único.** Dos atos praticados em audiência considerar-se-ão desde logo cientes as partes, os interessados e defensores.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-67"
+    },
+    {
+      "artigo": "68",
+      "artigo_normalizado": "68",
+      "texto": "**Art. 68.** Do ato de intimação do autor do fato e do mandado de citação do acusado, constará a necessidade de seu comparecimento acompanhado de advogado, com a advertência de que, na sua falta, ser-lhe-á designado defensor público.\n\n##### Seção II — Da fase preliminar",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-68"
+    },
+    {
+      "artigo": "69",
+      "artigo_normalizado": "69",
+      "texto": "**Art. 69.** A autoridade policial que tomar conhecimento da ocorrência lavrará termo circunstanciado e o encaminhará imediatamente ao Juizado, com o autor do fato e a vítima, providenciando-se as requisições dos exames periciais necessários.\n\n**Parágrafo único.** Ao autor do fato que, após a lavratura do termo, for imediatamente encaminhado ao juizado ou assumir o compromisso de a ele comparecer, não se imporá prisão em flagrante, nem se exigirá fiança. Em caso de violência doméstica, o juiz poderá determinar, como medida de cautela, seu afastamento do lar, domicílio ou local de convivência com a vítima. *(Parágrafo único com redação dada pela Lei nº 10.455, de 13/5/2002, publicado no DOU de 14/5/2002, em vigor 45 dias após a publicação)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-69"
+    },
+    {
+      "artigo": "70",
+      "artigo_normalizado": "70",
+      "texto": "**Art. 70.** Comparecendo o autor do fato e a vítima, e não sendo possível a realização imediata da audiência preliminar, será designada data próxima, da qual ambos sairão cientes.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-70"
+    },
+    {
+      "artigo": "71",
+      "artigo_normalizado": "71",
+      "texto": "**Art. 71.** Na falta do comparecimento de qualquer dos envolvidos, a Secretaria providenciará sua intimação e, se for o caso, a do responsável civil, na forma dos arts. 67 e 68 desta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-71"
+    },
+    {
+      "artigo": "72",
+      "artigo_normalizado": "72",
+      "texto": "**Art. 72.** Na audiência preliminar, presente o representante do Ministério Público, o autor do fato e a vítima e, se possível, o responsável civil, acompanhados por seus advogados, o Juiz esclarecerá sobre a possibilidade da composição dos danos e da aceitação da proposta de aplicação imediata de pena não privativa de liberdade.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-72"
+    },
+    {
+      "artigo": "73",
+      "artigo_normalizado": "73",
+      "texto": "**Art. 73.** A conciliação será conduzida pelo Juiz ou por conciliador sob sua orientação.\n\n**Parágrafo único.** Os conciliadores são auxiliares da Justiça, recrutados, na forma da lei local, preferentemente entre bacharéis em Direito, excluídos os que exerçam funções na administração da Justiça Criminal.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-73"
+    },
+    {
+      "artigo": "74",
+      "artigo_normalizado": "74",
+      "texto": "**Art. 74.** A composição dos danos civis será reduzida a escrito e, homologada pelo Juiz mediante sentença irrecorrível, terá eficácia de título a ser executado no juízo civil competente.\n\n**Parágrafo único.** Tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou representação.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-74"
+    },
+    {
+      "artigo": "75",
+      "artigo_normalizado": "75",
+      "texto": "**Art. 75.** Não obtida a composição dos danos civis, será dada imediatamente ao ofendido a oportunidade de exercer o direito de representação verbal, que será reduzida a termo.\n\n**Parágrafo único.** O não oferecimento da representação na audiência preliminar não implica decadência do direito, que poderá ser exercido no prazo previsto em lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-75"
+    },
+    {
+      "artigo": "76",
+      "artigo_normalizado": "76",
+      "texto": "**Art. 76.** Havendo representação ou tratando-se de crime de ação penal pública incondicionada, não sendo caso de arquivamento, o Ministério Público poderá propor a aplicação imediata de pena restritiva de direitos ou multas, a ser especificada na proposta.\n\n**§ 1º** Nas hipóteses de ser a pena de multa a única aplicável, o Juiz poderá reduzi-la até a metade.\n\n**§ 2º** Não se admitirá a proposta se ficar comprovado:\n\nI - ter sido o autor da infração condenado, pela prática de crime, à pena privativa de liberdade, por sentença definitiva;\n\nII - ter sido o agente beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa, nos termos deste artigo;\n\nIII - não indicarem os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, ser necessária e suficiente a adoção da medida.\n\n**§ 3º** Aceita a proposta pelo autor da infração e seu defensor, será submetida à apreciação do Juiz.\n\n**§ 4º** Acolhendo a proposta do Ministério Público aceita pelo autor da infração, o Juiz aplicará a pena restritiva de direitos ou multa, que não importará em reincidência, sendo registrada apenas para impedir novamente o mesmo benefício no prazo de cinco anos.\n\n**§ 5º** Da sentença prevista no parágrafo anterior caberá a apelação referida no art. 82 desta Lei.\n\n**§ 6º** A imposição da sanção de que trata o § 4º deste artigo não constará de certidão de antecedentes criminais, salvo para os fins previstos no mesmo dispositivo, e não terá efeitos civis, cabendo aos interessados propor ação cabível no juízo cível.\n\n##### Seção III — Do procedimento sumariíssimo",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-76"
+    },
+    {
+      "artigo": "77",
+      "artigo_normalizado": "77",
+      "texto": "**Art. 77.** Na ação penal de iniciativa pública, quando não houver aplicação de pena, pela ausência do autor do fato, ou pela não ocorrência da hipótese prevista no art. 76 desta Lei, o Ministério Público oferecerá ao Juiz, de imediato, denúncia oral, se não houver necessidade de diligências imprescindíveis.\n\n**§ 1º** Para o oferecimento da denúncia, que será elaborada com base no termo de ocorrência referido no art. 69 desta Lei, com dispensa do inquérito policial, prescindir-se-á do exame do corpo de delito quando a materialidade do crime estiver aferida por boletim médico ou prova equivalente.\n\n**§ 2º** Se a complexidade ou circunstâncias do caso não permitirem a formulação da denúncia, o Ministério Público poderá requerer ao Juiz o encaminhamento das peças existentes, na forma do parágrafo único do art. 66 desta Lei.\n\n**§ 3º** Na ação penal de iniciativa do ofendido poderá ser oferecida queixa oral, cabendo ao Juiz verificar se a complexidade e as circunstâncias do caso determinam a adoção das providências previstas no parágrafo único do art. 66 desta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-77"
+    },
+    {
+      "artigo": "78",
+      "artigo_normalizado": "78",
+      "texto": "**Art. 78.** Oferecida a denúncia ou queixa, será reduzida a termo, entregando-se cópia ao acusado, que com ela ficará citado e imediatamente cientificado da designação de dia e hora para a audiência de instrução e julgamento, da qual também tomarão ciência o Ministério Público, o ofendido, o responsável civil e seus advogados.\n\n**§ 1º** Se o acusado não estiver presente, será citado na forma dos arts. 66 e 68 desta Lei e cientificado da data da audiência de instrução e julgamento, devendo a ela trazer suas testemunhas ou apresentar requerimento para intimação, no mínimo cinco dias antes de sua realização.\n\n**§ 2º** Não estando presentes o ofendido e o responsável civil, serão intimados nos termos do art. 67 desta Lei para comparecerem à audiência de instrução e julgamento.\n\n**§ 3º** As testemunhas arroladas serão intimadas na forma prevista no art. 67 desta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-78"
+    },
+    {
+      "artigo": "79",
+      "artigo_normalizado": "79",
+      "texto": "**Art. 79.** No dia e hora designados para a audiência de instrução e julgamento, se na fase preliminar não tiver havido possibilidade de tentativa de conciliação e de oferecimento de proposta pelo Ministério Público, proceder-se-á nos termos dos arts. 72, 73, 74 e 75 desta Lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-79"
+    },
+    {
+      "artigo": "80",
+      "artigo_normalizado": "80",
+      "texto": "**Art. 80.** Nenhum ato será adiado, determinando o Juiz, quando imprescindível, a condução coercitiva de quem deva comparecer.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-80"
+    },
+    {
+      "artigo": "81",
+      "artigo_normalizado": "81",
+      "texto": "**Art. 81.** Aberta a audiência, será dada a palavra ao defensor para responder à acusação, após o que o Juiz receberá, ou não, a denúncia ou queixa; havendo recebimento, serão ouvidas a vítima e as testemunhas de acusação e defesa, interrogando-se a seguir o acusado, se presente, passando-se imediatamente aos debates orais e à prolação da sentença.\n\n**§ 1º** Todas as provas serão produzidas na audiência de instrução e julgamento, podendo o Juiz limitar ou excluir as que considerar excessivas, impertinentes ou protelatórias.\n\n**§ 1º-A.** Durante a audiência, todas as partes e demais sujeitos processuais presentes no ato deverão respeitar a dignidade da vítima, sob pena de responsabilização civil, penal e administrativa, cabendo ao juiz garantir o cumprimento do disposto neste artigo, vedadas:\n\nI - a manifestação sobre circunstâncias ou elementos alheios aos fatos objeto de apuração nos autos;\n\nII - a utilização de linguagem, de informações ou de material que ofendam a dignidade da vítima ou de testemunhas. *(Parágrafo acrescido pela Lei nº 14.245, de 22/11/2021)*\n\n**§ 2º** De todo o ocorrido na audiência será lavrado termo, assinado pelo Juiz e pelas partes, contendo breve resumo dos fatos relevantes ocorridos em audiência e a sentença.\n\n**§ 3º** A sentença, dispensado o relatório, mencionará os elementos de convicção do Juiz.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-81"
+    },
+    {
+      "artigo": "82",
+      "artigo_normalizado": "82",
+      "texto": "**Art. 82.** Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelação, que poderá ser julgada por turma composta de três Juízes em exercício no primeiro grau de jurisdição, reunidos na sede do Juizado.\n\n**§ 1º** A apelação será interposta no prazo de dez dias, contados da ciência da sentença pelo Ministério Público, pelo réu e seu defensor, por petição escrita, da qual constarão as razões e o pedido do recorrente.\n\n**§ 2º** O recorrido será intimado para oferecer resposta escrita no prazo de dez dias.\n\n**§ 3º** As partes poderão requerer a transcrição da gravação da fita magnética a que alude o § 3º do art. 65 desta Lei.\n\n**§ 4º** As partes serão intimadas da data da sessão de julgamento pela imprensa.\n\n**§ 5º** Se a sentença for confirmada pelos próprios fundamentos, a súmula do julgamento servirá de acórdão.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-82"
+    },
+    {
+      "artigo": "83",
+      "artigo_normalizado": "83",
+      "texto": "**Art. 83.** Cabem embargos de declaração quando, em sentença ou acórdão, houver obscuridade, contradição ou omissão. *(“Caput” do artigo com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor 1 ano após a publicação)*\n\n**§ 1º** Os embargos de declaração serão opostos por escrito ou oralmente, no prazo de cinco dias, contados da ciência da decisão.\n\n**§ 2º** Os embargos de declaração interrompem o prazo para a interposição de recurso. *(Parágrafo com redação dada pela Lei nº 13.105, de 16/3/2015, publicada no DOU de 17/3/2015, em vigor 1 ano após a publicação)*\n\n**§ 3º** Os erros materiais podem ser corrigidos de ofício.\n\n##### Seção IV — Da execução",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-83"
+    },
+    {
+      "artigo": "84",
+      "artigo_normalizado": "84",
+      "texto": "**Art. 84.** Aplicada exclusivamente pena de multa, seu cumprimento far-se-á mediante pagamento na Secretaria do Juizado.\n\n**Parágrafo único.** Efetuado o pagamento, o Juiz declarará extinta a punibilidade, determinando que a condenação não fique constando dos registros criminais, exceto para fins de requisição judicial.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-84"
+    },
+    {
+      "artigo": "85",
+      "artigo_normalizado": "85",
+      "texto": "**Art. 85.** Não efetuado o pagamento de multa, será feita a conversão em pena privativa da liberdade, ou restritiva de direitos, nos termos previstos em lei.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-85"
+    },
+    {
+      "artigo": "86",
+      "artigo_normalizado": "86",
+      "texto": "**Art. 86.** A execução das penas privativas de liberdade e restritivas de direitos, ou de multa cumulada com estas, será processada perante o órgão competente, nos termos da lei.\n\n##### Seção V — Das despesas processuais",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-86"
+    },
+    {
+      "artigo": "87",
+      "artigo_normalizado": "87",
+      "texto": "**Art. 87.** Nos casos de homologação do acordo civil e aplicação de pena restritiva de direitos ou multa (arts. 74 e 76, § 4º), as despesas processuais serão reduzidas, conforme dispuser lei estadual.\n\n##### Seção VI — Disposições finais",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-87"
+    },
+    {
+      "artigo": "88",
+      "artigo_normalizado": "88",
+      "texto": "**Art. 88.** Além das hipóteses do Código Penal e da legislação especial, dependerá de representação a ação penal relativa aos crimes de lesões corporais leves e lesões culposas.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-88"
+    },
+    {
+      "artigo": "89",
+      "artigo_normalizado": "89",
+      "texto": "**Art. 89.** Nos crimes em que a pena mínima cominada for igual ou inferior a um ano, abrangidas ou não por esta Lei, o Ministério Público, ao oferecer a denúncia, poderá propor a suspensão do processo, por dois a quatro anos, desde que o acusado não esteja sendo processado ou não tenha sido condenado por outro crime, presentes os demais requisitos que autorizariam a suspensão condicional da pena (art. 77 do Código Penal).\n\n**§ 1º** Aceita a proposta pelo acusado e seu defensor, na presença do Juiz, este, recebendo a denúncia, poderá suspender o processo, submetendo o acusado a período de prova, sob as seguintes condições:\n\nI - reparação do dano, salvo impossibilidade de fazê-lo;\n\nII - proibição de freqüentar determinados lugares;\n\nIII - proibição de ausentar-se da comarca onde reside, sem autorização do Juiz;\n\nIV - comparecimento pessoal e obrigatório a juízo, mensalmente, para informar e justificar suas atividades.\n\n**§ 2º** O Juiz poderá especificar outras condições a que fica subordinada a suspensão, desde que adequadas ao fato e à situação pessoal do acusado.\n\n**§ 3º** A suspensão será revogada se, no curso do prazo, o beneficiário vier a ser processado por outro crime ou não efetuar, sem motivo justificado, a reparação do dano.\n\n**§ 4º** A suspensão poderá ser revogada se o acusado vier a ser processado, no curso do prazo, por contravenção, ou descumprir qualquer outra condição imposta.\n\n**§ 5º** Expirado o prazo sem revogação, o Juiz declarará extinta a punibilidade.\n\n**§ 6º** Não correrá a prescrição durante o prazo de suspensão do processo.\n\n**§ 7º** Se o acusado não aceitar a proposta prevista neste artigo, o processo prosseguirá em seus ulteriores termos.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-89"
+    },
+    {
+      "artigo": "90",
+      "artigo_normalizado": "90",
+      "texto": "**Art. 90.** As disposições desta Lei não se aplicam aos processos penais cuja instrução já estiver iniciada. *(Vide ADI nº 1.719)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-90"
+    },
+    {
+      "artigo": "90-A",
+      "artigo_normalizado": "90-A",
+      "texto": "**Art. 90-A.** As disposições desta Lei não se aplicam no âmbito da Justiça Militar. *(Artigo acrescido pela Lei nº 9.839, de 27/9/1999)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-90-a"
+    },
+    {
+      "artigo": "91",
+      "artigo_normalizado": "91",
+      "texto": "**Art. 91.** Nos casos em que esta Lei passa a exigir representação para a propositura da ação penal pública, o ofendido ou seu representante legal será intimado para oferecê-la no prazo de trinta dias, sob pena de decadência.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-91"
+    },
+    {
+      "artigo": "92",
+      "artigo_normalizado": "92",
+      "texto": "**Art. 92.** Aplicam-se subsidiariamente as disposições dos Códigos Penal e de Processo Penal, no que não forem incompatíveis com esta Lei.\n\n#### CAPÍTULO IV — DISPOSIÇÕES FINAIS COMUNS",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-92"
+    },
+    {
+      "artigo": "93",
+      "artigo_normalizado": "93",
+      "texto": "**Art. 93.** Lei Estadual disporá sobre o Sistema de Juizados Especiais Cíveis e Criminais, sua organização, composição e competência.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-93"
+    },
+    {
+      "artigo": "94",
+      "artigo_normalizado": "94",
+      "texto": "**Art. 94.** Os serviços de cartório poderão ser prestados, e as audiências realizadas fora da sede da Comarca, em bairros ou cidades a ela pertencentes, ocupando instalações de prédios públicos, de acordo com audiências previamente anunciadas.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-94"
+    },
+    {
+      "artigo": "95",
+      "artigo_normalizado": "95",
+      "texto": "**Art. 95.** Os Estados, Distrito Federal e Territórios criarão e instalarão os Juizados Especiais no prazo de seis meses, a contar da vigência desta Lei.\n\n**Parágrafo único.** No prazo de 6 (seis) meses, contado da publicação desta Lei, serão criados e instalados os Juizados Especiais Itinerantes, que deverão dirimir, prioritariamente, os conflitos existentes nas áreas rurais ou nos locais de menor concentração populacional. *(Parágrafo único acrescido pela Lei nº 12.726, de 16/10/2012)*",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-95"
+    },
+    {
+      "artigo": "96",
+      "artigo_normalizado": "96",
+      "texto": "**Art. 96.** Esta Lei entra em vigor no prazo de sessenta dias após a sua publicação.",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-96"
+    },
+    {
+      "artigo": "97",
+      "artigo_normalizado": "97",
+      "texto": "**Art. 97.** Ficam revogadas a Lei nº 4.611, de 2 de abril de 1965 e a Lei nº 7.244, de 7 de novembro de 1984.\n\nBrasília, 26 de setembro de 1995; 174º da Independência e 107º da República.\n\nFERNANDO HENRIQUE CARDOSO\n\nNelson A. Jobim",
+      "urn_dispositivo": "urn:lex:br:federal:lei:1995-09-26;9099!art-97"
+    }
+  ]
+}

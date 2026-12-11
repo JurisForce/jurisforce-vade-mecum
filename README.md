@@ -33,6 +33,29 @@ print(art5["urn_dispositivo"])
 print(art5["texto"][:500])
 ```
 
+<!-- alteracoes:inicio -->
+
+## Alterações Legislativas Recentes (Antes e Depois)
+
+Este Vade Mecum monitora **diariamente** os textos oficiais do Planalto, detecta mudanças **artigo por artigo**, gera o comparativo **Antes e Depois** com explicação prática e publica um commit dedicado com a fonte oficial.
+
+| Referência | Norma | Norma Alteradora | Mudanças | Explicação e Comparativo |
+|---|---|---|---:|---|
+| `2026` | **LGPD** | Lei nº 15.452, de 2026 | 1 | A alteração promovida pela Lei nº 15.452, de 2026, no art. 55-A da LGPD tem caráter exclusivamente redacion... · [Antes/Depois](alteracoes/2026/2026__lgpd-2018__lei-n-15-452-de-2026.md) |
+| `2026` | **LGPD** | Lei nº 15.352, de 2026 | 4 | A alteração promovida pela Lei nº 15.352, de 2026, tem efeito formal: os dispositivos do art. 5º, XIX, e do... · [Antes/Depois](alteracoes/2026/2026__lgpd-2018__lei-n-15-352-de-2026.md) |
+| `2026` | **ECA** | Lei nº 15.487, de 2026 | 31 | Alteração detectada em 31 dispositivo(s) de Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) (ECA),... · [Antes/Depois](alteracoes/2026/2026__eca-1990__lei-n-15-487-de-2026.md) |
+| `2026` | **ECA** | Lei nº 15.426, de 2026 | 15 | A Lei nº 15.426/2026 altera o ECA para padronizar a denominação dos Conselhos dos Direitos da Criança e do... · [Antes/Depois](alteracoes/2026/2026__eca-1990__lei-n-15-426-de-2026.md) |
+| `2026` | **CTN** | Lei Complementar nº 236, de 2026 | 171 | A alteração inclui dispositivos sobre solução de consulta e pareceres jurídicos no art. 107, definindo efei... · [Antes/Depois](alteracoes/2026/2026__codigo-tributario-nacional-1966__lei-complementar-n-236-de-2026.md) |
+| `2026` | **CTN** | Lei Complementar nº 227, de 2026 | 18 | A Lei Complementar nº 227/2026 revogou o parágrafo único do art. 34 do CTN, que estabelecia tantos fatos ge... · [Antes/Depois](alteracoes/2026/2026__codigo-tributario-nacional-1966__lei-complementar-n-227-de-2026.md) |
+| `2026` | **CPP/1941** | Lei nº 15.438, de 2026 | 2 | A alteração renomeia o antigo parágrafo único do art. 38 para § 1º, mantendo o mesmo conteúdo sobre decadên... · [Antes/Depois](alteracoes/2026/2026__codigo-processo-penal-1941__lei-n-15-438-de-2026.md) |
+| `2026` | **CPP/1941** | Lei nº 15.358, de 2026 | 12 | Alteração detectada em 12 dispositivo(s) de Código de Processo Penal (Decreto-Lei nº 3.689/1941) (CPP/1941)... · [Antes/Depois](alteracoes/2026/2026__codigo-processo-penal-1941__lei-n-15-358-de-2026.md) |
+| `2026` | **CPC/2015** | Lei nº 15.484, de 2026 | 24 | A Lei nº 15.484/2026 incorpora ao CPC/2015 o regime de relevância da questão de direito federal infraconsti... · [Antes/Depois](alteracoes/2026/2026__codigo-processo-civil-2015__lei-n-15-484-de-2026.md) |
+| `2026` | **CP/1940** | Lei nº 15.397, de 2026 | 33 | A Lei nº 15.397/2026 alterou o art. 155 do Código Penal, elevando penas e ajustando hipóteses do furto. Na... · [Antes/Depois](alteracoes/2026/2026__codigo-penal-1940__lei-n-15-397-de-2026.md) |
+
+Ver linha do tempo completa em **[`alteracoes/HISTORICO.md`](alteracoes/HISTORICO.md)** ou dados estruturados em **[`alteracoes/changelog.jsonl`](alteracoes/changelog.jsonl)**.
+
+<!-- alteracoes:fim -->
+
 ## Catálogo de Normas (2026-12-11)
 
 | Sigla | Norma | Artigos | Versão | Arquivos |

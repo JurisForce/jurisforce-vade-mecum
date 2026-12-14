@@ -2,10 +2,11 @@
 
 Linha do tempo das alterações detectadas no texto oficial do Planalto, com **explicação prática**, **comparativo Antes e Depois** artigo por artigo e **link da fonte oficial**.
 
-Total de pacotes de alteração registrados: **23** | Formato legível por máquina: [`changelog.jsonl`](changelog.jsonl)
+Total de pacotes de alteração registrados: **24** | Formato legível por máquina: [`changelog.jsonl`](changelog.jsonl)
 
 | Data / Ano | Norma | Norma Alteradora | Dispositivos | O que mudou na prática | Antes e Depois |
 |---|---|---|---:|---|---|
+| `2026-12-14` | **CF/88** | Emenda Constitucional nº 97, de 2017; Emenda Constitucional nº 111, de 2021; Emenda Constitucional nº 117, de 2022 | 16 | O comparativo fornecido mostra, de forma textualmente visível, a inclusão do art. 164-B, que exige que Poderes e órgãos constitucionalmente autônom... | [Ver Antes/Depois](2026/2026-12-14__constituicao-federal-1988.md) |
 | `2026` | **LGPD** | Lei nº 15.452, de 2026 | 1 | A alteração promovida pela Lei nº 15.452, de 2026, no art. 55-A da LGPD tem caráter exclusivamente redacional: a sigla ANPD passa a ser apresentada... | [Ver Antes/Depois](2026/2026__lgpd-2018__lei-n-15-452-de-2026.md) |
 | `2026` | **LGPD** | Lei nº 15.352, de 2026 | 4 | A alteração promovida pela Lei nº 15.352, de 2026, tem efeito formal: os dispositivos do art. 5º, XIX, e do art. 55-C (incisos V-A, V-B e VI) da LG... | [Ver Antes/Depois](2026/2026__lgpd-2018__lei-n-15-352-de-2026.md) |
 | `2026` | **ECA** | Lei nº 15.487, de 2026 | 31 | Alteração detectada em 31 dispositivo(s) de Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) (ECA), com referência a Lei nº 15.487, de 2026... | [Ver Antes/Depois](2026/2026__eca-1990__lei-n-15-487-de-2026.md) |

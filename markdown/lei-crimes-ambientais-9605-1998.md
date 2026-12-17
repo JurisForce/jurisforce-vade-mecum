@@ -570,8 +570,8 @@ invasora nociva realizados conforme legislação vigente.
 (Incluído pela Lei nº
 15.587, de 2026)
 
-§ 4º O
-disposto neste artigo não se aplica às práticas culturalmente referenciadas.
+§ 4º
+(VETADO).
 
 (Incluído pela Lei nº
 15.587, de 2026)

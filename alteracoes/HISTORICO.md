@@ -2,10 +2,11 @@
 
 Linha do tempo das alterações detectadas no texto oficial do Planalto, com **explicação prática**, **comparativo Antes e Depois** artigo por artigo e **link da fonte oficial**.
 
-Total de pacotes de alteração registrados: **26** | Formato legível por máquina: [`changelog.jsonl`](changelog.jsonl)
+Total de pacotes de alteração registrados: **27** | Formato legível por máquina: [`changelog.jsonl`](changelog.jsonl)
 
 | Data / Ano | Norma | Norma Alteradora | Dispositivos | O que mudou na prática | Antes e Depois |
 |---|---|---|---:|---|---|
+| `2026-12-17` | **Lei 9.605/1998** | Lei nº 15.587, de 2026 | 1 | O comparativo fornecido para o art. 29-A não apresenta diferença textual identificável entre o antes e o depois: o trecho reproduzido é o mesmo. As... | [Ver Antes/Depois](2026/2026-12-17__lei-crimes-ambientais-9605-1998.md) |
 | `2026-12-17` | **CF/88** | Emenda Constitucional nº 20, de 1998; Emenda Constitucional nº 141, de 2026; Emenda Constitucional nº 53, de 2006 | 1 | O comparativo fornecido para o art. 7º da CF/88 não mostra alteração textual: o trecho antes e depois é idêntico. Assim, não há mudança prática a s... | [Ver Antes/Depois](2026/2026-12-17__constituicao-federal-1988.md) |
 | `2026-12-16` | **Lei 9.605/1998** | Lei nº 15.587, de 2026; Lei nº 14.064, de 2020; Lei nº 15.150, de 2025 | 5 | A alteração torna mais graves algumas condutas contra a fauna, ao substituir penas de detenção por reclusão e elevar patamares em dispositivos como... | [Ver Antes/Depois](2026/2026-12-16__lei-crimes-ambientais-9605-1998.md) |
 | `2026-12-14` | **CF/88** | Emenda Constitucional nº 97, de 2017; Emenda Constitucional nº 111, de 2021; Emenda Constitucional nº 117, de 2022 | 16 | O comparativo fornecido mostra, de forma textualmente visível, a inclusão do art. 164-B, que exige que Poderes e órgãos constitucionalmente autônom... | [Ver Antes/Depois](2026/2026-12-14__constituicao-federal-1988.md) |

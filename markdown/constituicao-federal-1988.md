@@ -671,9 +671,9 @@ Emenda Constitucional nº 141, de 2026)
 XIV - jornada de seis horas para o trabalho realizado em turnos
 ininterruptos de revezamento, salvo negociação coletiva;
 
-XV - repouso semanal remunerado, preferencialmente aos domingos;
-
-(Vide Emenda
+XV - repouso semanal
+remunerado de 2 (dois) dias, um dos quais preferencialmente aos domingos; (Redação
+dada pela Emenda
 Constitucional nº 141, de 2026)
 (Vigência)
 
@@ -18541,36 +18541,43 @@ nº 143, de 2026)
 II – serão extintas as contribuições previstas na
 alínea ‘b’ do inciso I e no
 inciso IV do caput do art. 195 e a contribuição para o Programa
-de Integração Social de que trata o art. 239, todos da Constituição Federal,
+de Integração Social de que trata o
+
+art. 239, todos da Constituição Federal,
 desde que instituída a contribuição referida no inciso I deste caput;
 
-(Redação dada pela Emenda
-Constitucional nº 143, de 2026)
+(Redação dada pela Emenda Constitucional
+nº 143, de 2026)
 
-III – o imposto previsto no inciso IV do caput
+III – o imposto previsto no
+
+inciso IV do caput
 do art. 153 da Constituição Federal terá suas alíquotas reduzidas a 0
 (zero), exceto em relação aos produtos:
 
-(Redação dada pela Emenda
-Constitucional nº 143, de 2026)
+(Redação dada pela Emenda Constitucional
+nº 143, de 2026)
 
 a) que tenham
 industrialização incentivada na Zona Franca de Manaus, conforme critérios
 estabelecidos em lei complementar; e
 
-(Redação dada pela Emenda
-Constitucional nº 143, de 2026)
+(Redação dada pela Emenda Constitucional
+nº 143, de 2026)
 
 b)
 enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao
-meio ambiente para fins de incidência do imposto previsto no inciso VIII do
-caput do art. 153 da Constituição Federal, nos termos da lei
-complementar que o instituiu, observado o disposto no inciso II do caput
+meio ambiente para fins de incidência do imposto previsto no
+
+inciso VIII do caput do art. 153 da Constituição Federal, nos termos da lei
+complementar que o instituiu, observado o disposto no
+
+inciso II do caput
 do art. 126-A deste Ato das Disposições
 Constitucionais Transitórias.
 
-(Redação dada pela Emenda
-Constitucional nº 143, de 2026)
+(Redação dada pela Emenda Constitucional
+nº 143, de 2026)
 
 Art. 126-A. A partir da produção de efeito das
 alíquotas a que se refere o inciso VI do § 6º do
@@ -18580,8 +18587,9 @@ art. 153 da Constituição Federal:
 nº 143, de 2026)
 
 I – será
-cobrado o imposto previsto no inciso VIII do caput
-do art. 153 da Constituição Federal; e
+cobrado o imposto previsto no
+
+inciso VIII do caput do art. 153 da Constituição Federal; e
 
 (Incluído pela Emenda Constitucional
 nº 143, de 2026)
